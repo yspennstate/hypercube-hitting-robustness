@@ -1,5 +1,7 @@
 # Hitting-time robustness of the hypercube
 
+Zenodo: [doi:10.5281/zenodo.24521842](https://doi.org/10.5281/zenodo.24521842) (all versions).
+
 Yitzchak Shmalo, Einstein Institute of Mathematics, The Hebrew University of Jerusalem.
 
 Zuckerman (Markov chain robustness, ITCS 2026, LIPIcs 362, Paper 118, doi:10.4230/LIPIcs.ITCS.2026.118) defined the hitting-time robustness of a random walk. It is the largest eps for which an adversary may change every transition probability by a factor in [1-eps, 1+eps], choosing the change from the whole history, and still not raise the maximum expected hitting time by more than a constant factor. He listed hypercubes among the graphs whose robustness is open.
