@@ -10,7 +10,7 @@ For the simple random walk on {0,1}^d, the strongest such adversary with eps = c
 
 ## Contents
 
-- `paper/main.tex`, `paper/main.pdf`: the paper.
+- `paper/main.tex`, [`paper/main.pdf`](paper/main.pdf) ([Zenodo version](https://doi.org/10.5281/zenodo.24521843)): the paper.
 - `code/rho_hit.py`: solves the birth-death recursion of Lemma 2.1 exactly and finds rho_hit(2), rho_hit(4) by bisection for d = 8 to 512 (the table in Section 4). Run `python3 rho_hit.py`; needs numpy, under a minute.
 - `code/full_cube_check.py`: value iteration over all 2^d vertices with the per-edge bounds, without the symmetry reduction, compared with the recursion for d = 3 to 8. Run `python3 full_cube_check.py` from the `code` folder.
 - `code/lazy_check.py`: the same checks for the lazy walk, against the closed form W = (2/(1-eps))^d.
